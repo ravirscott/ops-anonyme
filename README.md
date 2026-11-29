@@ -6,9 +6,9 @@
 > No identity No traces No mercy
 
 
-[![Live Demo](https://img.shields.io/badge/Live-ops--anonyme--production.up.railway.app-00ff90?style=for-the-badge)](https://ops-anonyme-production.up.railway.app)
+[![Live Demo](https://img.shields.io/badge/Live-ravirscott.github.io%2Fops--anonyme-00ff90?style=for-the-badge)](https://ravirscott.github.io/ops-anonyme/)
 [![GitHub](https://img.shields.io/badge/GitHub-ravirscott%2Fops--anonyme-181717?style=for-the-badge&logo=github)](https://github.com/ravirscott/ops-anonyme)
-[![Railway](https://img.shields.io/badge/Deployed%20on-Railway-8B5CF6?style=for-the-badge)](https://railway.app)
+[![GitHub Pages](https://img.shields.io/badge/Deployed%20on-GitHub%20Pages-222222?style=for-the-badge)](https://ravirscott.github.io/ops-anonyme/)
 [![Node.js](https://img.shields.io/badge/Node.js-18+-339933?style=for-the-badge&logo=nodedotjs)](https://nodejs.org)
 
 ---
@@ -16,7 +16,7 @@
 ## 🌐 Live Site
 
 ```
-https://ops-anonyme-production.up.railway.app
+https://ravirscott.github.io/ops-anonyme/
 ```
 
 ---
@@ -70,7 +70,7 @@ https://ops-anonyme-production.up.railway.app
 ## 🚀 Kaise Use Karein
 
 ### Room Banana
-1. Site kholo: [ops-anonyme-production.up.railway.app](https://ops-anonyme-production.up.railway.app)
+1. Site kholo: [ravirscott.github.io/ops-anonyme](https://ravirscott.github.io/ops-anonyme/)
 2. **"CREATE ROOM"** section mein:
    - Room Name daalo — jaise `secret-ops`
    - Secret Key daalo — jaise `mypassword123`
@@ -102,7 +102,7 @@ https://ops-anonyme-production.up.railway.app
 | Security | crypto (built-in), express-rate-limit |
 | Frontend | Vanilla HTML + CSS + JS |
 | Fonts | Share Tech Mono (Google Fonts) |
-| Deployment | Railway.app |
+| Deployment | GitHub Pages (frontend) + Render (backend) |
 | Storage | In-memory (RAM only) |
 
 ---
@@ -198,6 +198,6 @@ MIT License — Free to use, modify, distribute.
 
 **Built with 🔐 for privacy. No logs. No traces. No mercy.**
 
-[🌐 Live Site](https://ops-anonyme-production.up.railway.app) • [📂 GitHub](https://github.com/ravirscott/ops-anonyme)
+[🌐 Live Site](https://ravirscott.github.io/ops-anonyme/) • [📂 GitHub](https://github.com/ravirscott/ops-anonyme)
 
 </div>

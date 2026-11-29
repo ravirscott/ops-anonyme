@@ -6,9 +6,9 @@
 > No identity No traces No mercy
 
 
-[![Live Demo](https://img.shields.io/badge/Live-ravirscott.github.io%2Fops--anonyme-00ff90?style=for-the-badge)](https://ravirscott.github.io/ops-anonyme/)
+[![Live Demo](https://img.shields.io/badge/Live-ops--anonyme.onrender.com-00ff90?style=for-the-badge)](https://ops-anonyme.onrender.com)
 [![GitHub](https://img.shields.io/badge/GitHub-ravirscott%2Fops--anonyme-181717?style=for-the-badge&logo=github)](https://github.com/ravirscott/ops-anonyme)
-[![GitHub Pages](https://img.shields.io/badge/Deployed%20on-GitHub%20Pages-222222?style=for-the-badge)](https://ravirscott.github.io/ops-anonyme/)
+[![Render](https://img.shields.io/badge/Deployed%20on-Render-46E3B7?style=for-the-badge)](https://ops-anonyme.onrender.com)
 [![Node.js](https://img.shields.io/badge/Node.js-18+-339933?style=for-the-badge&logo=nodedotjs)](https://nodejs.org)
 
 ---
@@ -16,8 +16,10 @@
 ## 🌐 Live Site
 
 ```
-https://ravirscott.github.io/ops-anonyme/
+https://ops-anonyme.onrender.com
 ```
+
+Frontend mirror (static UI only, chat needs the Render backend): https://ravirscott.github.io/ops-anonyme/
 
 ---
 
@@ -70,7 +72,7 @@ https://ravirscott.github.io/ops-anonyme/
 ## 🚀 Kaise Use Karein
 
 ### Room Banana
-1. Site kholo: [ravirscott.github.io/ops-anonyme](https://ravirscott.github.io/ops-anonyme/)
+1. Site kholo: [ops-anonyme.onrender.com](https://ops-anonyme.onrender.com)
 2. **"CREATE ROOM"** section mein:
    - Room Name daalo — jaise `secret-ops`
    - Secret Key daalo — jaise `mypassword123`
@@ -198,6 +200,6 @@ MIT License — Free to use, modify, distribute.
 
 **Built with 🔐 for privacy. No logs. No traces. No mercy.**
 
-[🌐 Live Site](https://ravirscott.github.io/ops-anonyme/) • [📂 GitHub](https://github.com/ravirscott/ops-anonyme)
+[🌐 Live Site](https://ops-anonyme.onrender.com) • [📂 GitHub](https://github.com/ravirscott/ops-anonyme)
 
 </div>
